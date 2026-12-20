@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<!-- ブラウザゲーム絶対ルール: 拡大制限セット (viewport固定) -->
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>ハロルド村のハロルド</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    background: #101018; color: #fff; height: 100%;
+    font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+    /* 拡大制限: タッチ操作でズーム/スクロールを誘発しない */
+    touch-action: none;
+    overscroll-behavior: none;
+    -webkit-user-select: none; user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100dvh; gap: 8px; padding: 8px; }
+  #wrap { position: relative; width: min(100%, 816px); }
+  canvas {
+    display: block; width: 100%; height: auto; background: #000;
+    image-rendering: pixelated; border-radius: 6px;
+    touch-action: none;
+  }
+  /* HUD */
+  #hud {
+    position: absolute; top: 8px; left: 8px; z-index: 5;
+    background: rgba(0,0,40,.78); border: 2px solid #fff; border-radius: 6px;
+    padding: 6px 12px; font-size: 15px; line-height: 1.5; pointer-events: none;
+  }
+  #hud .gold { color: #ffd94d; font-weight: bold; }
+  /* 会話ウィンドウ */
+  #msg {
+    position: absolute; left: 2%; right: 2%; bottom: 2%; z-index: 6;
+    background: rgba(0,0,48,.88); border: 2px solid #fff; border-radius: 8px;
+    padding: 12px 16px; min-height: 96px; display: none;
+    font-size: 17px; line-height: 1.65; cursor: pointer; touch-action: manipulation;
+  }
+  #msg .name { color: #8fd3ff; font-weight: bold; display: block; margin-bottom: 2px; }
+  #msg .next { position: absolute; right: 12px; bottom: 6px; animation: blink 1s infinite; font-size: 13px; }
+  @keyframes blink { 50% { opacity: 0; } }
+  /* 選択肢 */
+  #choices {
+    position: absolute; left: 50%; transform: translateX(-50%); bottom: 34%; z-index: 7;
+    background: rgba(0,0,48,.92); border: 2px solid #fff; border-radius: 8px;
+    padding: 8px; display: none; min-width: 240px;
+  }
+  #choices button {
+    display: block; width: 100%; text-align: left; background: transparent; color: #fff;
+    border: 0; border-radius: 4px; padding: 10px 14px; font-size: 17px; cursor: pointer;
+    touch-action: manipulation;
+  }
+  #choices button.sel, #choices button:active { background: #2a4d9b; }
+  /* タイトル / エンディング */
+  .overlay {
+    position: absolute; inset: 0; z-index: 9; display: none;
+    flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+    background: rgba(4,6,24,.88); text-align: center; padding: 20px; border-radius: 6px;
+  }
+  .overlay h1 { font-size: clamp(26px, 6vw, 44px); color: #ffd94d; text-shadow: 2px 2px 0 #7a4d00; }
+  .overlay p { font-size: 16px; line-height: 1.8; max-width: 560px; }
+  .overlay .start { font-size: 18px; animation: blink 1.2s infinite; }
+  .overlay .crown { font-size: 52px; }
+  /* 仮想コントローラ */
+  #pad { display: flex; justify-content: space-between; width: min(100%, 816px); padding: 2px 6px 0; }
+  #dpad { display: grid; grid-template-columns: repeat(3, 52px); grid-template-rows: repeat(3, 52px); gap: 2px; }
+  #dpad button, #abtns button {
+    background: #262640; color: #fff; border: 2px solid #55557a; border-radius: 10px;
+    font-size: 20px; touch-action: none; -webkit-user-select: none; user-select: none;
+  }
+  #dpad button:active, #abtns button:active { background: #3d5aa8; }
+  #dpad .up { grid-area: 1/2; } #dpad .left { grid-area: 2/1; } #dpad .right { grid-area: 2/3; } #dpad .down { grid-area: 3/2; }
+  #abtns { display: flex; gap: 12px; align-items: center; }
+  #abtns button { width: 64px; height: 64px; border-radius: 50%; font-size: 17px; font-weight: bold; }
+  #btnA { background: #5a2626 !important; } #btnB { background: #26405a !important; }
+  #hint { font-size: 12.5px; color: #aaa; text-align: center; }
+  input { font-size: 16px; } /* 入力時自動ズーム防止 (本作に入力欄はないが規則として明記) */
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="816" height="624"></canvas>
+  <div id="hud">所持金 <span class="gold" id="gold">0 G</span>　改名費用まであと <span class="gold" id="goal">300 G</span></div>
+  <div id="msg"><span class="name"></span><span class="text"></span><span class="next">▼</span></div>
+  <div id="choices"></div>
+  <div class="overlay" id="title">
+    <h1>ハロルド村のハロルド</h1>
+    <p>住民全員が金髪の勇者で、全員の名前がハロルドの村。<br>
+    主人公ハロルド（デフォルト名）は改名を夢見て、<br>名前変更屋の料金 300G を貯めることにした。</p>
+    <p class="start">― タップ / Enter で はじめる ―</p>
+  </div>
+  <div class="overlay" id="ending">
+    <div class="crown">👑</div>
+    <h1>本物のハロルド 誕生</h1>
+    <p id="endingText"></p>
+    <p>～ おわり ～<br>遊んでくれてありがとうございました。</p>
+    <p class="start">― タップ / Enter で タイトルへ ―</p>
+  </div>
+</div>
+<div id="pad">
+  <div id="dpad">
+    <button class="up" data-dir="up" aria-label="上">▲</button>
+    <button class="left" data-dir="left" aria-label="左">◀</button>
+    <button class="right" data-dir="right" aria-label="右">▶</button>
+    <button class="down" data-dir="down" aria-label="下">▼</button>
+  </div>
+  <div id="abtns">
+    <button id="btnB">B<br><small>戻る</small></button>
+    <button id="btnA">A<br><small>決定</small></button>
+  </div>
+</div>
+<p id="hint">操作: 十字キー/矢印・WASD で移動、Aボタン/Enter・Z で調べる・決定、Bボタン/Esc・X でキャンセル</p>
+<script>
+  // 拡大制限: ピンチズーム開始とダブルタップ拡大を止める
+  document.addEventListener('gesturestart', function (e) { e.preventDefault(); }, { passive: false });
+  document.addEventListener('dblclick', function (e) { e.preventDefault(); }, { passive: false });
+  document.addEventListener('touchmove', function (e) { if (e.touches.length > 1) e.preventDefault(); }, { passive: false });
+</script>
+<script src="js/runtime.js"></script>
+</body>
+</html>

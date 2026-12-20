@@ -1,0 +1,26 @@
+[
+ null,
+ {
+  "id": 1,
+  "name": "ハロルド",
+  "nickname": "デフォルト勇者",
+  "classId": 1,
+  "initialLevel": 1,
+  "maxLevel": 99,
+  "characterName": "Harold",
+  "characterIndex": 0,
+  "faceName": "Harold",
+  "faceIndex": 0,
+  "battlerName": "Harold",
+  "traits": [],
+  "equips": [
+   1,
+   0,
+   0,
+   0,
+   0
+  ],
+  "profile": "村で一番最初に作られた気がする勇者。",
+  "note": ""
+ }
+]

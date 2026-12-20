@@ -1,0 +1,3132 @@
+{
+ "displayName": "ハロルド村",
+ "tilesetId": 1,
+ "width": 17,
+ "height": 13,
+ "scrollType": 0,
+ "specifyBattleback": false,
+ "battleback1Name": "",
+ "battleback2Name": "",
+ "autoplayBgm": false,
+ "bgm": {
+  "name": "",
+  "pan": 0,
+  "pitch": 100,
+  "volume": 90
+ },
+ "autoplayBgs": false,
+ "bgs": {
+  "name": "",
+  "pan": 0,
+  "pitch": 100,
+  "volume": 90
+ },
+ "disableDashing": false,
+ "encounterStep": 30,
+ "parallaxName": "",
+ "parallaxLoopX": false,
+ "parallaxLoopY": false,
+ "parallaxSx": 0,
+ "parallaxSy": 0,
+ "parallaxShow": true,
+ "note": "タイルIDは本ランタイム定義: 0草 1道 2壁 3水 4畑 5井戸 6木 7花",
+ "data": [
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  0,
+  2,
+  2,
+  2,
+  2,
+  0,
+  0,
+  0,
+  0,
+  0,
+  2,
+  2,
+  2,
+  2,
+  2,
+  6,
+  6,
+  0,
+  2,
+  2,
+  2,
+  2,
+  6,
+  0,
+  0,
+  0,
+  0,
+  2,
+  2,
+  2,
+  2,
+  2,
+  6,
+  6,
+  0,
+  2,
+  2,
+  1,
+  2,
+  0,
+  0,
+  1,
+  0,
+  0,
+  2,
+  2,
+  1,
+  2,
+  2,
+  6,
+  6,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  6,
+  6,
+  0,
+  6,
+  0,
+  0,
+  0,
+  7,
+  0,
+  1,
+  0,
+  0,
+  0,
+  6,
+  0,
+  0,
+  0,
+  6,
+  6,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  6,
+  6,
+  0,
+  5,
+  0,
+  7,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  6,
+  6,
+  6,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  6,
+  0,
+  0,
+  0,
+  0,
+  0,
+  6,
+  6,
+  0,
+  0,
+  4,
+  4,
+  4,
+  4,
+  0,
+  1,
+  0,
+  0,
+  0,
+  0,
+  3,
+  3,
+  3,
+  6,
+  6,
+  0,
+  0,
+  4,
+  4,
+  4,
+  4,
+  0,
+  1,
+  0,
+  0,
+  7,
+  0,
+  3,
+  3,
+  3,
+  6,
+  6,
+  0,
+  6,
+  4,
+  4,
+  4,
+  4,
+  6,
+  1,
+  0,
+  6,
+  0,
+  0,
+  3,
+  3,
+  3,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  6,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "events": [
+  null,
+  {
+   "id": 1,
+   "name": "村長ハロルド",
+   "note": "",
+   "pages": [
+    {
+     "conditions": {
+      "actorId": 1,
+      "actorValid": false,
+      "itemId": 1,
+      "itemValid": false,
+      "selfSwitchCh": "A",
+      "selfSwitchValid": false,
+      "switch1Id": 1,
+      "switch1Valid": false,
+      "switch2Id": 1,
+      "switch2Valid": false,
+      "variableId": 1,
+      "variableValid": false,
+      "variableValue": 0
+     },
+     "directionFix": false,
+     "image": {
+      "tileId": 0,
+      "characterName": "Harold",
+      "direction": 2,
+      "pattern": 1,
+      "characterIndex": 0
+     },
+     "list": [
+      {
+       "code": 101,
+       "indent": 0,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "村長ハロルドだ。もちろん私もハロルドだ。"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "この村は住民全員ハロルド。名簿を開けば3ページ目までハロルドだ。"
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 0,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "改名したい……。もう「そこのハロルド！」で"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "全員振り向く生活は嫌なんだ……。"
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 0,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "名前変更屋は北東の建物だ。料金は 300G。"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "村の依頼をこなせば貯まるはずだ。達成した依頼は \\V[1] / 4 件だぞ。"
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 0,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "……なお、変更屋の店主もハロルドだ。"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "あと、変更後の名前の評判は保証しない。"
+       ]
+      },
+      {
+       "code": 0,
+       "indent": 0,
+       "parameters": []
+      }
+     ],
+     "moveFrequency": 3,
+     "moveRoute": {
+      "list": [
+       {
+        "code": 0,
+        "parameters": []
+       }
+      ],
+      "repeat": true,
+      "skippable": false,
+      "wait": false
+     },
+     "moveSpeed": 3,
+     "moveType": 0,
+     "priorityType": 1,
+     "stepAnime": false,
+     "through": false,
+     "trigger": 0,
+     "walkAnime": true
+    }
+   ],
+   "x": 4,
+   "y": 5
+  },
+  {
+   "id": 2,
+   "name": "井戸",
+   "note": "",
+   "pages": [
+    {
+     "conditions": {
+      "actorId": 1,
+      "actorValid": false,
+      "itemId": 1,
+      "itemValid": false,
+      "selfSwitchCh": "A",
+      "selfSwitchValid": false,
+      "switch1Id": 1,
+      "switch1Valid": false,
+      "switch2Id": 1,
+      "switch2Valid": false,
+      "variableId": 1,
+      "variableValid": false,
+      "variableValue": 0
+     },
+     "directionFix": false,
+     "image": {
+      "tileId": 0,
+      "characterName": "",
+      "direction": 2,
+      "pattern": 1,
+      "characterIndex": 0
+     },
+     "list": [
+      {
+       "code": 101,
+       "indent": 0,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "井戸係のハロルドだ。釣瓶が重くてな……"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "代わりに水を汲んでくれたら 50G 出そう。"
+       ]
+      },
+      {
+       "code": 102,
+       "indent": 0,
+       "parameters": [
+        [
+         "汲む",
+         "やめておく"
+        ],
+        -1,
+        0,
+        2,
+        0
+       ]
+      },
+      {
+       "code": 402,
+       "indent": 0,
+       "parameters": [
+        0,
+        "汲む"
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 1,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "おお助かる！ ……って、お前もハロルドだったな。"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "礼の言い合いがややこしい。"
+       ]
+      },
+      {
+       "code": 125,
+       "indent": 1,
+       "parameters": [
+        0,
+        0,
+        50
+       ]
+      },
+      {
+       "code": 121,
+       "indent": 1,
+       "parameters": [
+        1,
+        1,
+        0
+       ]
+      },
+      {
+       "code": 122,
+       "indent": 1,
+       "parameters": [
+        1,
+        1,
+        1,
+        0,
+        1
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 1,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "システム"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "50G を手に入れた！（依頼 \\V[1] / 4 件 達成）"
+       ]
+      },
+      {
+       "code": 402,
+       "indent": 0,
+       "parameters": [
+        1,
+        "やめておく"
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 1,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "じゃあ自分で汲むか……ハロルド（俺）よろしく。"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "……独り言が一番ややこしいんだよな、この村。"
+       ]
+      },
+      {
+       "code": 404,
+       "indent": 0,
+       "parameters": []
+      },
+      {
+       "code": 0,
+       "indent": 0,
+       "parameters": []
+      }
+     ],
+     "moveFrequency": 3,
+     "moveRoute": {
+      "list": [
+       {
+        "code": 0,
+        "parameters": []
+       }
+      ],
+      "repeat": true,
+      "skippable": false,
+      "wait": false
+     },
+     "moveSpeed": 3,
+     "moveType": 0,
+     "priorityType": 1,
+     "stepAnime": false,
+     "through": false,
+     "trigger": 0,
+     "walkAnime": true
+    },
+    {
+     "conditions": {
+      "actorId": 1,
+      "actorValid": false,
+      "itemId": 1,
+      "itemValid": false,
+      "selfSwitchCh": "A",
+      "selfSwitchValid": false,
+      "switch1Id": 1,
+      "switch1Valid": true,
+      "switch2Id": 1,
+      "switch2Valid": false,
+      "variableId": 1,
+      "variableValid": false,
+      "variableValue": 0
+     },
+     "directionFix": false,
+     "image": {
+      "tileId": 0,
+      "characterName": "",
+      "direction": 2,
+      "pattern": 1,
+      "characterIndex": 0
+     },
+     "list": [
+      {
+       "code": 101,
+       "indent": 0,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "汲みたての水だ。汲んだのはハロルドで、"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "飲むのもハロルドだ。"
+       ]
+      },
+      {
+       "code": 0,
+       "indent": 0,
+       "parameters": []
+      }
+     ],
+     "moveFrequency": 3,
+     "moveRoute": {
+      "list": [
+       {
+        "code": 0,
+        "parameters": []
+       }
+      ],
+      "repeat": true,
+      "skippable": false,
+      "wait": false
+     },
+     "moveSpeed": 3,
+     "moveType": 0,
+     "priorityType": 1,
+     "stepAnime": false,
+     "through": false,
+     "trigger": 0,
+     "walkAnime": true
+    }
+   ],
+   "x": 2,
+   "y": 7
+  },
+  {
+   "id": 3,
+   "name": "畑のハロルド",
+   "note": "",
+   "pages": [
+    {
+     "conditions": {
+      "actorId": 1,
+      "actorValid": false,
+      "itemId": 1,
+      "itemValid": false,
+      "selfSwitchCh": "A",
+      "selfSwitchValid": false,
+      "switch1Id": 1,
+      "switch1Valid": false,
+      "switch2Id": 1,
+      "switch2Valid": false,
+      "variableId": 1,
+      "variableValid": false,
+      "variableValue": 0
+     },
+     "directionFix": false,
+     "image": {
+      "tileId": 0,
+      "characterName": "Harold",
+      "direction": 2,
+      "pattern": 1,
+      "characterIndex": 0
+     },
+     "list": [
+      {
+       "code": 101,
+       "indent": 0,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "畑のハロルドだ。暇つぶしにクイズをやろう。"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "全問……いや1問正解で 80G だ。"
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 0,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "問題：勇者ハロルドの最大の弱点は？"
+       ]
+      },
+      {
+       "code": 102,
+       "indent": 0,
+       "parameters": [
+        [
+         "火属性の魔法",
+         "魔王の説教",
+         "「デフォルト名」と呼ばれること"
+        ],
+        -1,
+        0,
+        2,
+        0
+       ]
+      },
+      {
+       "code": 402,
+       "indent": 0,
+       "parameters": [
+        0,
+        "火属性の魔法"
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 1,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "ブブー。火は普通に効くけど弱点じゃない。"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "もう一度考えてみてくれ。"
+       ]
+      },
+      {
+       "code": 402,
+       "indent": 0,
+       "parameters": [
+        1,
+        "魔王の説教"
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 1,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "ブブー。説教は長いだけで弱点じゃない。"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "もう一度考えてみてくれ。"
+       ]
+      },
+      {
+       "code": 402,
+       "indent": 0,
+       "parameters": [
+        2,
+        "「デフォルト名」と呼ばれること"
+       ]
+      },
+      {
+       "code": 125,
+       "indent": 1,
+       "parameters": [
+        0,
+        0,
+        80
+       ]
+      },
+      {
+       "code": 121,
+       "indent": 1,
+       "parameters": [
+        2,
+        2,
+        0
+       ]
+      },
+      {
+       "code": 122,
+       "indent": 1,
+       "parameters": [
+        1,
+        1,
+        1,
+        0,
+        1
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 1,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "大正解。刺さるんだよな、それが一番。"
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 1,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "システム"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "80G を手に入れた！（依頼 \\V[1] / 4 件 達成）"
+       ]
+      },
+      {
+       "code": 404,
+       "indent": 0,
+       "parameters": []
+      },
+      {
+       "code": 0,
+       "indent": 0,
+       "parameters": []
+      }
+     ],
+     "moveFrequency": 3,
+     "moveRoute": {
+      "list": [
+       {
+        "code": 0,
+        "parameters": []
+       }
+      ],
+      "repeat": true,
+      "skippable": false,
+      "wait": false
+     },
+     "moveSpeed": 3,
+     "moveType": 0,
+     "priorityType": 1,
+     "stepAnime": false,
+     "through": false,
+     "trigger": 0,
+     "walkAnime": true
+    },
+    {
+     "conditions": {
+      "actorId": 1,
+      "actorValid": false,
+      "itemId": 1,
+      "itemValid": false,
+      "selfSwitchCh": "A",
+      "selfSwitchValid": false,
+      "switch1Id": 2,
+      "switch1Valid": true,
+      "switch2Id": 1,
+      "switch2Valid": false,
+      "variableId": 1,
+      "variableValid": false,
+      "variableValue": 0
+     },
+     "directionFix": false,
+     "image": {
+      "tileId": 0,
+      "characterName": "Harold",
+      "direction": 2,
+      "pattern": 1,
+      "characterIndex": 0
+     },
+     "list": [
+      {
+       "code": 101,
+       "indent": 0,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "クイズの答えは内緒にしてくれ。"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "村中で回すと景品が足りなくなる。"
+       ]
+      },
+      {
+       "code": 0,
+       "indent": 0,
+       "parameters": []
+      }
+     ],
+     "moveFrequency": 3,
+     "moveRoute": {
+      "list": [
+       {
+        "code": 0,
+        "parameters": []
+       }
+      ],
+      "repeat": true,
+      "skippable": false,
+      "wait": false
+     },
+     "moveSpeed": 3,
+     "moveType": 0,
+     "priorityType": 1,
+     "stepAnime": false,
+     "through": false,
+     "trigger": 0,
+     "walkAnime": true
+    }
+   ],
+   "x": 5,
+   "y": 10
+  },
+  {
+   "id": 4,
+   "name": "子供ハロルド",
+   "note": "",
+   "pages": [
+    {
+     "conditions": {
+      "actorId": 1,
+      "actorValid": false,
+      "itemId": 1,
+      "itemValid": false,
+      "selfSwitchCh": "A",
+      "selfSwitchValid": false,
+      "switch1Id": 1,
+      "switch1Valid": false,
+      "switch2Id": 1,
+      "switch2Valid": false,
+      "variableId": 1,
+      "variableValid": false,
+      "variableValue": 0
+     },
+     "directionFix": false,
+     "image": {
+      "tileId": 0,
+      "characterName": "Harold",
+      "direction": 2,
+      "pattern": 1,
+      "characterIndex": 0
+     },
+     "list": [
+      {
+       "code": 101,
+       "indent": 0,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "かくれんぼ中！ ぼくの弟のハロルドが隠れてるよ。"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "ヒントは村の東の樽。見つけたら 70G あげるって、"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "さっき兄のハロルドと約束したの！"
+       ]
+      },
+      {
+       "code": 0,
+       "indent": 0,
+       "parameters": []
+      }
+     ],
+     "moveFrequency": 3,
+     "moveRoute": {
+      "list": [
+       {
+        "code": 0,
+        "parameters": []
+       }
+      ],
+      "repeat": true,
+      "skippable": false,
+      "wait": false
+     },
+     "moveSpeed": 3,
+     "moveType": 0,
+     "priorityType": 1,
+     "stepAnime": false,
+     "through": false,
+     "trigger": 0,
+     "walkAnime": true
+    },
+    {
+     "conditions": {
+      "actorId": 1,
+      "actorValid": false,
+      "itemId": 1,
+      "itemValid": false,
+      "selfSwitchCh": "A",
+      "selfSwitchValid": false,
+      "switch1Id": 3,
+      "switch1Valid": true,
+      "switch2Id": 1,
+      "switch2Valid": false,
+      "variableId": 1,
+      "variableValid": false,
+      "variableValue": 0
+     },
+     "directionFix": false,
+     "image": {
+      "tileId": 0,
+      "characterName": "Harold",
+      "direction": 2,
+      "pattern": 1,
+      "characterIndex": 0
+     },
+     "list": [
+      {
+       "code": 101,
+       "indent": 0,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "弟ハロルド、樽の中で寝てたね……。"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "あれは反則だと思う。"
+       ]
+      },
+      {
+       "code": 0,
+       "indent": 0,
+       "parameters": []
+      }
+     ],
+     "moveFrequency": 3,
+     "moveRoute": {
+      "list": [
+       {
+        "code": 0,
+        "parameters": []
+       }
+      ],
+      "repeat": true,
+      "skippable": false,
+      "wait": false
+     },
+     "moveSpeed": 3,
+     "moveType": 0,
+     "priorityType": 1,
+     "stepAnime": false,
+     "through": false,
+     "trigger": 0,
+     "walkAnime": true
+    }
+   ],
+   "x": 12,
+   "y": 6
+  },
+  {
+   "id": 5,
+   "name": "樽",
+   "note": "",
+   "pages": [
+    {
+     "conditions": {
+      "actorId": 1,
+      "actorValid": false,
+      "itemId": 1,
+      "itemValid": false,
+      "selfSwitchCh": "A",
+      "selfSwitchValid": false,
+      "switch1Id": 1,
+      "switch1Valid": false,
+      "switch2Id": 1,
+      "switch2Valid": false,
+      "variableId": 1,
+      "variableValid": false,
+      "variableValue": 0
+     },
+     "directionFix": false,
+     "image": {
+      "tileId": 0,
+      "characterName": "",
+      "direction": 2,
+      "pattern": 1,
+      "characterIndex": 0
+     },
+     "list": [
+      {
+       "code": 101,
+       "indent": 0,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "樽"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "……もぞもぞ。"
+       ]
+      },
+      {
+       "code": 102,
+       "indent": 0,
+       "parameters": [
+        [
+         "樽を開ける",
+         "そっとしておく"
+        ],
+        -1,
+        0,
+        2,
+        0
+       ]
+      },
+      {
+       "code": 402,
+       "indent": 0,
+       "parameters": [
+        0,
+        "樽を開ける"
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 1,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "弟ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "ばれたかー！ かくれんぼは終了だ。"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "約束の 70G、兄ハロルドじゃなくて僕からね。ややこしいね。"
+       ]
+      },
+      {
+       "code": 125,
+       "indent": 1,
+       "parameters": [
+        0,
+        0,
+        70
+       ]
+      },
+      {
+       "code": 121,
+       "indent": 1,
+       "parameters": [
+        3,
+        3,
+        0
+       ]
+      },
+      {
+       "code": 122,
+       "indent": 1,
+       "parameters": [
+        1,
+        1,
+        1,
+        0,
+        1
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 1,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "システム"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "70G を手に入れた！（依頼 \\V[1] / 4 件 達成）"
+       ]
+      },
+      {
+       "code": 402,
+       "indent": 0,
+       "parameters": [
+        1,
+        "そっとしておく"
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 1,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "樽"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "……もぞもぞ。（まだ出たくないらしい）"
+       ]
+      },
+      {
+       "code": 404,
+       "indent": 0,
+       "parameters": []
+      },
+      {
+       "code": 0,
+       "indent": 0,
+       "parameters": []
+      }
+     ],
+     "moveFrequency": 3,
+     "moveRoute": {
+      "list": [
+       {
+        "code": 0,
+        "parameters": []
+       }
+      ],
+      "repeat": true,
+      "skippable": false,
+      "wait": false
+     },
+     "moveSpeed": 3,
+     "moveType": 0,
+     "priorityType": 1,
+     "stepAnime": false,
+     "through": false,
+     "trigger": 0,
+     "walkAnime": true
+    },
+    {
+     "conditions": {
+      "actorId": 1,
+      "actorValid": false,
+      "itemId": 1,
+      "itemValid": false,
+      "selfSwitchCh": "A",
+      "selfSwitchValid": false,
+      "switch1Id": 3,
+      "switch1Valid": true,
+      "switch2Id": 1,
+      "switch2Valid": false,
+      "variableId": 1,
+      "variableValid": false,
+      "variableValue": 0
+     },
+     "directionFix": false,
+     "image": {
+      "tileId": 0,
+      "characterName": "",
+      "direction": 2,
+      "pattern": 1,
+      "characterIndex": 0
+     },
+     "list": [
+      {
+       "code": 101,
+       "indent": 0,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "樽"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "空っぽの樽。ハロルドの抜け殻が残っている。"
+       ]
+      },
+      {
+       "code": 0,
+       "indent": 0,
+       "parameters": []
+      }
+     ],
+     "moveFrequency": 3,
+     "moveRoute": {
+      "list": [
+       {
+        "code": 0,
+        "parameters": []
+       }
+      ],
+      "repeat": true,
+      "skippable": false,
+      "wait": false
+     },
+     "moveSpeed": 3,
+     "moveType": 0,
+     "priorityType": 1,
+     "stepAnime": false,
+     "through": false,
+     "trigger": 0,
+     "walkAnime": true
+    }
+   ],
+   "x": 15,
+   "y": 5
+  },
+  {
+   "id": 6,
+   "name": "商人ハロルド",
+   "note": "",
+   "pages": [
+    {
+     "conditions": {
+      "actorId": 1,
+      "actorValid": false,
+      "itemId": 1,
+      "itemValid": false,
+      "selfSwitchCh": "A",
+      "selfSwitchValid": false,
+      "switch1Id": 1,
+      "switch1Valid": false,
+      "switch2Id": 1,
+      "switch2Valid": false,
+      "variableId": 1,
+      "variableValid": false,
+      "variableValue": 0
+     },
+     "directionFix": false,
+     "image": {
+      "tileId": 0,
+      "characterName": "Harold",
+      "direction": 2,
+      "pattern": 1,
+      "characterIndex": 0
+     },
+     "list": [
+      {
+       "code": 101,
+       "indent": 0,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "露店のハロルドだ。荷物運びのバイト、どうだ？"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "重いぞ。なんせ中身はハロルド像（石製）だ。報酬 100G。"
+       ]
+      },
+      {
+       "code": 102,
+       "indent": 0,
+       "parameters": [
+        [
+         "働く",
+         "働かない"
+        ],
+        -1,
+        0,
+        2,
+        0
+       ]
+      },
+      {
+       "code": 402,
+       "indent": 0,
+       "parameters": [
+        0,
+        "働く"
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 1,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "システム"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "ハロルドは ハロルド像を 3往復 運んだ！"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "うち1体が自分にそっくりで、少し切なくなった。"
+       ]
+      },
+      {
+       "code": 125,
+       "indent": 1,
+       "parameters": [
+        0,
+        0,
+        100
+       ]
+      },
+      {
+       "code": 121,
+       "indent": 1,
+       "parameters": [
+        4,
+        4,
+        0
+       ]
+      },
+      {
+       "code": 122,
+       "indent": 1,
+       "parameters": [
+        1,
+        1,
+        1,
+        0,
+        1
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 1,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "毎度あり。……レシートの宛名はハロルドでいいな？"
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 1,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "システム"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "100G を手に入れた！（依頼 \\V[1] / 4 件 達成）"
+       ]
+      },
+      {
+       "code": 402,
+       "indent": 0,
+       "parameters": [
+        1,
+        "働かない"
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 1,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "まあいい。ハロルド像も売れ残ってるしな……。"
+       ]
+      },
+      {
+       "code": 404,
+       "indent": 0,
+       "parameters": []
+      },
+      {
+       "code": 0,
+       "indent": 0,
+       "parameters": []
+      }
+     ],
+     "moveFrequency": 3,
+     "moveRoute": {
+      "list": [
+       {
+        "code": 0,
+        "parameters": []
+       }
+      ],
+      "repeat": true,
+      "skippable": false,
+      "wait": false
+     },
+     "moveSpeed": 3,
+     "moveType": 0,
+     "priorityType": 1,
+     "stepAnime": false,
+     "through": false,
+     "trigger": 0,
+     "walkAnime": true
+    },
+    {
+     "conditions": {
+      "actorId": 1,
+      "actorValid": false,
+      "itemId": 1,
+      "itemValid": false,
+      "selfSwitchCh": "A",
+      "selfSwitchValid": false,
+      "switch1Id": 4,
+      "switch1Valid": true,
+      "switch2Id": 1,
+      "switch2Valid": false,
+      "variableId": 1,
+      "variableValid": false,
+      "variableValue": 0
+     },
+     "directionFix": false,
+     "image": {
+      "tileId": 0,
+      "characterName": "Harold",
+      "direction": 2,
+      "pattern": 1,
+      "characterIndex": 0
+     },
+     "list": [
+      {
+       "code": 101,
+       "indent": 0,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "ハロルド"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "ハロルド像、1体どうだ？ 自分への贈り物に。"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "……いらないか。顔が同じだもんな。"
+       ]
+      },
+      {
+       "code": 0,
+       "indent": 0,
+       "parameters": []
+      }
+     ],
+     "moveFrequency": 3,
+     "moveRoute": {
+      "list": [
+       {
+        "code": 0,
+        "parameters": []
+       }
+      ],
+      "repeat": true,
+      "skippable": false,
+      "wait": false
+     },
+     "moveSpeed": 3,
+     "moveType": 0,
+     "priorityType": 1,
+     "stepAnime": false,
+     "through": false,
+     "trigger": 0,
+     "walkAnime": true
+    }
+   ],
+   "x": 10,
+   "y": 5
+  },
+  {
+   "id": 7,
+   "name": "名前変更屋ドア",
+   "note": "",
+   "pages": [
+    {
+     "conditions": {
+      "actorId": 1,
+      "actorValid": false,
+      "itemId": 1,
+      "itemValid": false,
+      "selfSwitchCh": "A",
+      "selfSwitchValid": false,
+      "switch1Id": 1,
+      "switch1Valid": false,
+      "switch2Id": 1,
+      "switch2Valid": false,
+      "variableId": 1,
+      "variableValid": false,
+      "variableValue": 0
+     },
+     "directionFix": false,
+     "image": {
+      "tileId": 0,
+      "characterName": "",
+      "direction": 2,
+      "pattern": 1,
+      "characterIndex": 0
+     },
+     "list": [
+      {
+       "code": 111,
+       "indent": 0,
+       "parameters": [
+        7,
+        300,
+        0
+       ]
+      },
+      {
+       "code": 101,
+       "indent": 1,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "名前変更屋"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "「いらっしゃいませー！ 改名 300G からでーす！」"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "（店主の声も、聞き覚えのあるハロルドの声だ）"
+       ]
+      },
+      {
+       "code": 201,
+       "indent": 1,
+       "parameters": [
+        0,
+        2,
+        6,
+        7,
+        8,
+        0
+       ]
+      },
+      {
+       "code": 411,
+       "indent": 0,
+       "parameters": []
+      },
+      {
+       "code": 101,
+       "indent": 1,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "名前変更屋"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "ドアに貼り紙がある。"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "『改名料金 300G。お金が足りないハロルド様は"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 1,
+       "parameters": [
+        "村の依頼をどうぞ。 ― 店主ハロルド』"
+       ]
+      },
+      {
+       "code": 412,
+       "indent": 0,
+       "parameters": []
+      },
+      {
+       "code": 0,
+       "indent": 0,
+       "parameters": []
+      }
+     ],
+     "moveFrequency": 3,
+     "moveRoute": {
+      "list": [
+       {
+        "code": 0,
+        "parameters": []
+       }
+      ],
+      "repeat": true,
+      "skippable": false,
+      "wait": false
+     },
+     "moveSpeed": 3,
+     "moveType": 0,
+     "priorityType": 0,
+     "stepAnime": false,
+     "through": false,
+     "trigger": 1,
+     "walkAnime": false
+    }
+   ],
+   "x": 13,
+   "y": 3
+  },
+  {
+   "id": 8,
+   "name": "村の看板",
+   "note": "",
+   "pages": [
+    {
+     "conditions": {
+      "actorId": 1,
+      "actorValid": false,
+      "itemId": 1,
+      "itemValid": false,
+      "selfSwitchCh": "A",
+      "selfSwitchValid": false,
+      "switch1Id": 1,
+      "switch1Valid": false,
+      "switch2Id": 1,
+      "switch2Valid": false,
+      "variableId": 1,
+      "variableValid": false,
+      "variableValue": 0
+     },
+     "directionFix": false,
+     "image": {
+      "tileId": 0,
+      "characterName": "",
+      "direction": 2,
+      "pattern": 1,
+      "characterIndex": 0
+     },
+     "list": [
+      {
+       "code": 101,
+       "indent": 0,
+       "parameters": [
+        "",
+        0,
+        0,
+        2,
+        "看板"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "『ハロルド村』 人口：ハロルド 32人"
+       ]
+      },
+      {
+       "code": 401,
+       "indent": 0,
+       "parameters": [
+        "依頼達成数：\\V[1] / 4 件（依頼主は全員ハロルド）"
+       ]
+      },
+      {
+       "code": 0,
+       "indent": 0,
+       "parameters": []
+      }
+     ],
+     "moveFrequency": 3,
+     "moveRoute": {
+      "list": [
+       {
+        "code": 0,
+        "parameters": []
+       }
+      ],
+      "repeat": true,
+      "skippable": false,
+      "wait": false
+     },
+     "moveSpeed": 3,
+     "moveType": 0,
+     "priorityType": 1,
+     "stepAnime": false,
+     "through": false,
+     "trigger": 0,
+     "walkAnime": true
+    }
+   ],
+   "x": 8,
+   "y": 5
+  }
+ ]
+}

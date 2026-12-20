@@ -1,0 +1,158 @@
+{
+ "advanced": {
+  "gameId": 1,
+  "screenWidth": 816,
+  "screenHeight": 624,
+  "uiAreaWidth": 816,
+  "uiAreaHeight": 624
+ },
+ "airship": {},
+ "armorTypes": [
+  "",
+  "一般防具"
+ ],
+ "attackMotions": [],
+ "battleBgm": {
+  "name": "",
+  "pan": 0,
+  "pitch": 100,
+  "volume": 90
+ },
+ "battleback1Name": "",
+ "battleback2Name": "",
+ "battlerHue": 0,
+ "battlerName": "",
+ "boat": {},
+ "currencyUnit": "G",
+ "defeatMe": {
+  "name": "",
+  "pan": 0,
+  "pitch": 100,
+  "volume": 90
+ },
+ "editMapId": 1,
+ "elements": [
+  "",
+  "物理"
+ ],
+ "equipTypes": [
+  "",
+  "武器",
+  "防具"
+ ],
+ "gameTitle": "ハロルド村のハロルド",
+ "gameoverMe": {
+  "name": "",
+  "pan": 0,
+  "pitch": 100,
+  "volume": 90
+ },
+ "itemCategories": [
+  true,
+  true,
+  true,
+  true
+ ],
+ "locale": "ja_JP",
+ "magicSkills": [
+  1
+ ],
+ "menuCommands": [
+  true,
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "optDisplayTp": true,
+ "optDrawTitle": true,
+ "optExr": false,
+ "optFloorDeath": false,
+ "optFollowers": true,
+ "optKeyItemsNumber": false,
+ "optSideView": false,
+ "optSlipDeath": false,
+ "optTransparent": false,
+ "partyMembers": [
+  1
+ ],
+ "ship": {},
+ "skillTypes": [
+  "",
+  "魔法"
+ ],
+ "sounds": [],
+ "startMapId": 1,
+ "startX": 8,
+ "startY": 8,
+ "switches": [
+  "",
+  "井戸クエスト完了",
+  "畑クイズ完了",
+  "かくれんぼ完了",
+  "バイト完了",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "改名イベント完了",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "エンディング"
+ ],
+ "terms": {
+  "basic": [],
+  "commands": [],
+  "params": [],
+  "messages": {}
+ },
+ "testBattlers": [],
+ "testTroopId": 1,
+ "title1Name": "",
+ "title2Name": "",
+ "titleBgm": {
+  "name": "",
+  "pan": 0,
+  "pitch": 100,
+  "volume": 90
+ },
+ "titleCommandWindow": {
+  "background": 0,
+  "offsetX": 0,
+  "offsetY": 0
+ },
+ "variables": [
+  "",
+  "依頼達成数"
+ ],
+ "versionId": 1,
+ "victoryMe": {
+  "name": "",
+  "pan": 0,
+  "pitch": 100,
+  "volume": 90
+ },
+ "weaponTypes": [
+  "",
+  "剣"
+ ],
+ "windowTone": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "tileSize": 48,
+ "hasEncryptedImages": false,
+ "hasEncryptedAudio": false,
+ "encryptionKey": ""
+}
